@@ -23,8 +23,8 @@ Welch's two-sample t-tests on those 10 proteins showed **no statistically signif
 ### 3. Effect of Memantine on Trisomic Mice (`Ts65Dn` + `C/S`)
 Running Welch's t-tests across all 77 proteins ($n = 9$ Memantine vs. $n = 7$ Saline) showed that memantine shifts **5 different proteins** at raw $p < 0.05$ (`NUMB_N`, `S6_N`, `Tau_N`, `GluR3_N`, and `SNCA_N`) while leaving the original 10 control learning proteins unchanged.
 
-![Memantine Top 5 Boxplots](figures/03_memantine_top5_boxplots.png)
-![Memantine Volcano Plot](figures/04_memantine_volcano_plot.png)
+![Memantine Top 5 Boxplots](figures/02_memantine_top5_boxplots.png)
+![Memantine Volcano Plot](figures/03_memantine_volcano_plot.png)
 
 ## How to Run
 1. Clone this repo and open the `.Rproj` file in RStudio.
